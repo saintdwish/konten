@@ -127,10 +127,19 @@
         0 0 46px rgba(195, 204, 216, 0.3);
       transform: scale(0.6);
       transition: transform 0.9s cubic-bezier(0.16, 1.3, 0.3, 1);
+      overflow: hidden;
     }
 
     .on .logo {
       transform: none;
+    }
+
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      padding: 12px;
     }
 
     .fn {
@@ -674,7 +683,12 @@
 
     <!-- SCENE 2 · LOGO FIRM -->
     <div class="sc" id="s2">
-      <div class="logo">P</div>
+      <div class="logo">
+        <img
+          src="https://raw.githubusercontent.com/saintdwish/konten/main/prop.png"
+          alt="Propanium"
+        />
+      </div>
       <div class="fn">Propanium</div>
       <div class="eb" style="margin-top: 8px;">Starting Challenge</div>
     </div>
